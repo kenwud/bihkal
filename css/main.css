@@ -1,0 +1,144 @@
+/* Global Reset & Retro Academic Theme */
+body {
+    background-color: #f4f1ea; /* Academic off-white */
+    color: #1a1a1a;          /* Dark charcoal */
+    font-family: "Courier New", Courier, monospace, serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid #1a1a1a;
+    padding: 2rem;
+    background-color: #fbf9f4;
+}
+
+/* Header & Typography */
+.archive-header, .compound-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.ascii-banner {
+    font-size: 0.55rem;
+    line-height: 1.1;
+    display: inline-block;
+    text-align: left;
+    margin: 0 auto 1rem auto;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    margin: 0 0 0.5rem 0;
+}
+
+h2, .subtitle {
+    font-size: 0.95rem;
+    font-weight: normal;
+    margin: 0 0 0.5rem 0;
+}
+
+.author-meta, .note {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #444;
+}
+
+.separator {
+    border: 0;
+    border-top: 1px solid #1a1a1a;
+    margin: 1.5rem 0;
+}
+
+/* Tables */
+.index-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+.index-table th, .index-table td {
+    border: 1px solid #1a1a1a;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+.index-table th {
+    background-color: #eae5dc;
+    font-weight: bold;
+}
+
+.index-table a {
+    color: #1a1a1a;
+    text-decoration: underline;
+}
+
+.status-active {
+    font-weight: bold;
+    color: #0b6623;
+}
+
+.status-archive {
+    font-style: italic;
+    color: #555;
+}
+
+/* Sections & ASCII Grid */
+.section-block {
+    margin-bottom: 2rem;
+}
+
+.section-block h3 {
+    font-size: 1rem;
+    border-bottom: 1px dashed #1a1a1a;
+    padding-bottom: 0.3rem;
+    margin-bottom: 0.75rem;
+}
+
+.ascii-grid {
+    background-color: #1a1a1a;
+    color: #f4f1ea;
+    padding: 1rem;
+    font-size: 0.85rem;
+    overflow-x: auto;
+    border: 1px solid #1a1a1a;
+}
+
+/* Player Component */
+.player-container {
+    padding: 1rem;
+    border: 1px dashed #1a1a1a;
+    background-color: #eae5dc;
+    text-align: center;
+}
+
+audio {
+    width: 100%;
+}
+
+.back-link {
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+}
+
+.back-link a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+.archive-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 3rem;
+}
